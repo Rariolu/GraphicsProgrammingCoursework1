@@ -34,14 +34,14 @@ namespace GraphicsProgramming
 			Vec3 direction;
 
 			//A pointer to the current position of the projectile.
-			Vec3* position;
+			Vec3* position = nullptr;
 
 			//The speed that the projectile travels in.
 			const float speed = 8.0f;
 
 			//The collider used to determine collisions
 			//between this and other gameobjects.
-			SphereCollider* sphereCollider;
+			SphereCollider* sphereCollider = nullptr;
 	};
 
 }
