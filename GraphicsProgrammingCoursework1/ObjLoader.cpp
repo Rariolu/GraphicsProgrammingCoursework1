@@ -401,12 +401,12 @@ namespace GraphicsProgramming
 		return a->vertexIndex < b->vertexIndex;
 	}
 
-	static inline unsigned int ParseOBJIndexValue(const string& token, unsigned int start, unsigned int end)
+	inline unsigned int ParseOBJIndexValue(const string& token, unsigned int start, unsigned int end)
 	{
 		return atoi(token.substr(start, end - start).c_str()) - 1;
 	}
 
-	static inline float ParseOBJFloatValue(const string& token, unsigned int start, unsigned int end)
+	inline float ParseOBJFloatValue(const string& token, unsigned int start, unsigned int end)
 	{
 		return (float)atof(token.substr(start, end - start).c_str());
 	}
