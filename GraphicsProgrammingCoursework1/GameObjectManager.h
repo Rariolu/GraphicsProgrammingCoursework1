@@ -14,9 +14,9 @@ namespace GraphicsProgramming
 			void AddGameObject(GameObject* gameObject);
 			void Clear();
 			void RemoveGameObject(GameObject* gameObject);
-			map<int, GameObject*>* GetDict();
+			map<intptr_t, GameObject*>* GetDict();
 		private:
-			map<int, GameObject*> gameObjects;
+			map<intptr_t, GameObject*> gameObjects;
 	};
 
 }
